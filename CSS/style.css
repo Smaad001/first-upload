@@ -1,0 +1,104 @@
+
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body{
+    background-color: rgb(18, 174, 185);
+    font-family: 'Courier New', Courier, monospace;
+
+
+#nav{
+    height: 80px;
+    width: 100%;
+    background-color: rgb(59, 121, 201);
+    color: white;
+}
+.container{
+    width: 1100px;
+    /* background-color: brown; */
+    margin: 0 auto;
+   
+
+}
+
+#nav .container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 100%;
+}
+#nav ul{
+    display: flex;
+    list-style-type: none;
+
+}
+
+#nav ul li{
+    display: inline-block;
+    margin-left: 30px;
+}
+
+#nav a{
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+#nav a:hover{
+    background-color: aqua;
+}
+
+#nav .logo{
+       font-size: x-large;
+    font-weight: bold;
+
+}
+
+#hero{
+    background-color: rgb(38, 38, 182);
+    color: white;
+    font-weight: 900;
+}
+
+#hero .container{
+    display: flex;
+}
+
+#hero .container .hero-content{
+display: flex;
+justify-content: center;
+align-items: center;
+flex-direction: column;
+}
+#hero h1{
+margin-bottom: 10px;
+       
+}
+
+#boxes{
+    color: white;
+}
+#boxes .container{
+ display: flex;
+ justify-content: space-around;
+ align-items: center;
+    }
+
+    .box{
+    flex: 1;
+    background-color: #0a51cc;
+    color: #fff;
+    border-radius: 20px;
+    margin: 20px 10px;
+    box-shadow: 0 3px 5px rgba(0, 0, 0, 0.6);
+    padding: 15px 20px
+    }
+
+    h2{
+    margin-bottom: 15px;
+}
+
+
